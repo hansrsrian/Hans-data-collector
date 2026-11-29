@@ -8019,3 +8019,11 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-11-28T18:28:36+00:00,2026-11-28T23:56:16+00:00,UAE,Natural Pearls,560,0,stockout,Prometheus,1795910176
 2026-11-28T02:12:14+00:00,2026-11-28T18:28:28+00:00,China,Blank Casino Chips,14,0,stockout,Prometheus,1795890508
 2026-11-28T18:28:28+00:00,2026-11-28T23:55:59+00:00,China,Peony,5833,0,stockout,Prometheus,1795910159
+2026-11-28T23:56:21+00:00,2026-11-29T07:05:12+00:00,South Africa,Raw Ivory,712,0,stockout,Prometheus,1795935912
+2026-11-28T23:56:21+00:00,2026-11-29T07:05:12+00:00,South Africa,Smoke Grenade,2094,0,stockout,Prometheus,1795935912
+2026-11-28T23:56:21+00:00,2026-11-29T07:05:12+00:00,South Africa,Lion Plushie,765,0,stockout,Prometheus,1795935912
+2026-11-28T23:56:20+00:00,2026-11-29T07:04:57+00:00,United Kingdom,Xanax,0,65,restock,Prometheus,1795935897
+2026-11-28T23:56:16+00:00,2026-11-29T07:04:57+00:00,UAE,Camel Plushie,1717,0,stockout,Prometheus,1795935897
+2026-11-28T23:56:16+00:00,2026-11-29T07:04:57+00:00,UAE,Natural Pearls,0,3523,restock,Prometheus,1795935897
+2026-11-28T23:55:49+00:00,2026-11-29T07:05:23+00:00,Hawaii,Shark Fin,0,438,restock,Prometheus,1795935923
+2026-11-28T23:55:59+00:00,2026-11-29T07:05:15+00:00,China,Peony,0,3557,restock,Prometheus,1795935915
