@@ -8046,3 +8046,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-11-30T03:46:39+00:00,2026-11-30T14:37:24+00:00,UAE,Camel Plushie,0,2015,restock,Prometheus,1796049444
 2026-11-30T03:46:39+00:00,2026-11-30T14:37:24+00:00,UAE,Natural Pearls,2,0,stockout,Prometheus,1796049444
 2026-11-30T03:46:13+00:00,2026-11-30T14:37:37+00:00,China,Peony,0,2228,restock,Prometheus,1796049457
+2026-11-30T14:37:38+00:00,2026-12-01T05:07:32+00:00,South Africa,Lion Plushie,706,0,stockout,Prometheus,1796101652
+2026-11-30T14:37:24+00:00,2026-12-01T05:07:23+00:00,UAE,Natural Pearls,0,1466,restock,Prometheus,1796101643
+2026-11-30T14:37:37+00:00,2026-12-01T05:07:26+00:00,China,Panda Plushie,1729,0,stockout,YATA,1796101646
