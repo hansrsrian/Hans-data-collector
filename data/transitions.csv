@@ -8073,3 +8073,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-04T19:21:53+00:00,2026-12-05T01:57:57+00:00,Hawaii,Shark Fin,1084,0,stockout,Prometheus,1796435877
 2026-12-04T10:23:23+00:00,2026-12-04T19:21:04+00:00,China,Blank Casino Chips,0,955,restock,Prometheus,1796412064
 2026-12-04T19:21:04+00:00,2026-12-05T01:57:50+00:00,China,Panda Plushie,692,0,stockout,Prometheus,1796435870
+2026-12-05T01:57:53+00:00,2026-12-05T10:30:11+00:00,United Kingdom,Xanax,823,0,stockout,Prometheus,1796466611
+2026-12-05T01:56:46+00:00,2026-12-05T10:30:16+00:00,UAE,Natural Pearls,0,1036,restock,YATA,1796466616
+2026-12-05T01:57:50+00:00,2026-12-05T10:29:23+00:00,China,Panda Plushie,0,1141,restock,YATA,1796466563
