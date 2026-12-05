@@ -8076,3 +8076,8 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-05T01:57:53+00:00,2026-12-05T10:30:11+00:00,United Kingdom,Xanax,823,0,stockout,Prometheus,1796466611
 2026-12-05T01:56:46+00:00,2026-12-05T10:30:16+00:00,UAE,Natural Pearls,0,1036,restock,YATA,1796466616
 2026-12-05T01:57:50+00:00,2026-12-05T10:29:23+00:00,China,Panda Plushie,0,1141,restock,YATA,1796466563
+2026-12-05T10:30:30+00:00,2026-12-05T18:54:53+00:00,South Africa,Raw Ivory,2215,0,stockout,Prometheus,1796496893
+2026-12-05T10:30:30+00:00,2026-12-05T18:54:53+00:00,South Africa,Xanax,0,1652,restock,Prometheus,1796496893
+2026-12-05T10:30:07+00:00,2026-12-05T18:54:52+00:00,Canada,Xanax,0,1934,restock,Prometheus,1796496892
+2026-12-05T10:30:11+00:00,2026-12-05T18:55:05+00:00,United Kingdom,Xanax,0,154,restock,Prometheus,1796496905
+2026-12-05T10:29:23+00:00,2026-12-05T18:55:12+00:00,China,Panda Plushie,1141,0,stockout,YATA,1796496912
