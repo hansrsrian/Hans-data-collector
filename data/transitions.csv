@@ -8068,3 +8068,8 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-03T20:29:20+00:00,2026-12-04T10:23:23+00:00,China,Panda Plushie,0,2236,restock,Prometheus,1796379803
 2026-12-04T10:17:16+00:00,2026-12-04T19:21:32+00:00,Japan,Xanax,285,0,stockout,YATA,1796412092
 2026-12-04T10:14:55+00:00,2026-12-04T19:21:45+00:00,Canada,Xanax,2269,0,stockout,YATA,1796412105
+2026-12-04T19:21:49+00:00,2026-12-05T01:57:53+00:00,South Africa,Raw Ivory,0,2333,restock,Prometheus,1796435873
+2026-12-04T19:21:36+00:00,2026-12-05T01:56:46+00:00,UAE,Natural Pearls,2140,0,stockout,YATA,1796435806
+2026-12-04T19:21:53+00:00,2026-12-05T01:57:57+00:00,Hawaii,Shark Fin,1084,0,stockout,Prometheus,1796435877
+2026-12-04T10:23:23+00:00,2026-12-04T19:21:04+00:00,China,Blank Casino Chips,0,955,restock,Prometheus,1796412064
+2026-12-04T19:21:04+00:00,2026-12-05T01:57:50+00:00,China,Panda Plushie,692,0,stockout,Prometheus,1796435870
