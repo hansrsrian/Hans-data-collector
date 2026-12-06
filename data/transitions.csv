@@ -8099,3 +8099,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-06T08:27:05+00:00,2026-12-06T17:25:30+00:00,UAE,Tribulus Omanense,4793,0,stockout,YATA,1796577930
 2026-12-06T08:27:07+00:00,2026-12-06T17:25:20+00:00,Hawaii,Shark Fin,2532,0,stockout,Prometheus,1796577920
 2026-12-06T08:26:08+00:00,2026-12-06T17:25:22+00:00,China,Panda Plushie,0,1992,restock,Prometheus,1796577922
+2026-12-06T17:25:21+00:00,2026-12-06T23:34:22+00:00,South Africa,Xanax,0,835,restock,Prometheus,1796600062
+2026-12-06T17:25:21+00:00,2026-12-06T23:34:22+00:00,South Africa,Lion Plushie,973,0,stockout,Prometheus,1796600062
+2026-12-06T17:25:30+00:00,2026-12-06T23:34:27+00:00,UAE,Camel Plushie,2230,0,stockout,Prometheus,1796600067
+2026-12-06T17:25:22+00:00,2026-12-06T23:34:19+00:00,China,Panda Plushie,1992,0,stockout,YATA,1796600059
