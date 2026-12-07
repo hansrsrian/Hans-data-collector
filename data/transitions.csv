@@ -8110,3 +8110,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-06T23:34:27+00:00,2026-12-07T04:36:09+00:00,UAE,Tribulus Omanense,0,3364,restock,Prometheus,1796618169
 2026-12-06T23:34:27+00:00,2026-12-07T04:36:09+00:00,UAE,Camel Plushie,0,1290,restock,Prometheus,1796618169
 2026-12-06T23:34:19+00:00,2026-12-07T04:36:08+00:00,China,Panda Plushie,0,1841,restock,YATA,1796618168
+2026-12-07T04:36:00+00:00,2026-12-07T16:16:47+00:00,South Africa,Smoke Grenade,1182,0,stockout,Prometheus,1796660207
+2026-12-07T04:36:09+00:00,2026-12-07T16:16:22+00:00,UAE,Tribulus Omanense,3364,0,stockout,Prometheus,1796660182
+2026-12-07T04:36:09+00:00,2026-12-07T16:16:22+00:00,UAE,Camel Plushie,1290,0,stockout,Prometheus,1796660182
+2026-12-07T04:36:08+00:00,2026-12-07T16:16:29+00:00,China,Panda Plushie,1841,0,stockout,YATA,1796660189
