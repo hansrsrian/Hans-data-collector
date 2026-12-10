@@ -8132,3 +8132,9 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-09T02:14:33+00:00,2026-12-09T15:04:31+00:00,South Africa,Lion Plushie,0,1803,restock,YATA,1796828671
 2026-12-09T02:14:33+00:00,2026-12-09T15:04:31+00:00,South Africa,African Violet,1574,0,stockout,YATA,1796828671
 2026-12-09T02:14:40+00:00,2026-12-09T15:04:09+00:00,Canada,Xanax,0,528,restock,Prometheus,1796828649
+2026-12-09T02:14:33+00:00,2026-12-09T15:04:31+00:00,South Africa,Raw Ivory,0,48,restock,YATA,1796828671
+2026-12-09T15:04:31+00:00,2026-12-10T05:39:38+00:00,South Africa,Xanax,0,751,restock,Prometheus,1796881178
+2026-12-09T15:04:31+00:00,2026-12-10T05:39:38+00:00,South Africa,African Violet,0,5318,restock,Prometheus,1796881178
+2026-12-09T15:04:33+00:00,2026-12-10T05:40:30+00:00,Japan,Xanax,0,235,restock,Prometheus,1796881230
+2026-12-09T02:14:46+00:00,2026-12-09T15:04:00+00:00,China,Blank Casino Chips,25,0,stockout,Prometheus,1796828640
+2026-12-09T15:04:00+00:00,2026-12-10T05:40:20+00:00,China,Panda Plushie,641,0,stockout,Prometheus,1796881220
