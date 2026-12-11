@@ -8143,3 +8143,9 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-10T05:40:12+00:00,2026-12-10T21:24:42+00:00,United Kingdom,Xanax,311,0,stockout,Prometheus,1796937882
 2026-12-10T05:40:20+00:00,2026-12-10T21:24:53+00:00,UAE,Camel Plushie,466,0,stockout,YATA,1796937893
 2026-12-10T05:40:20+00:00,2026-12-10T21:24:43+00:00,China,Panda Plushie,0,1307,restock,Prometheus,1796937883
+2026-12-10T21:24:51+00:00,2026-12-11T11:04:02+00:00,South Africa,Raw Ivory,1017,0,stockout,Prometheus,1796987042
+2026-12-10T21:24:51+00:00,2026-12-11T11:04:02+00:00,South Africa,Smoke Grenade,277,0,stockout,Prometheus,1796987042
+2026-12-10T21:24:51+00:00,2026-12-11T11:04:02+00:00,South Africa,Lion Plushie,665,0,stockout,Prometheus,1796987042
+2026-12-10T21:24:51+00:00,2026-12-11T11:04:02+00:00,South Africa,African Violet,8555,0,stockout,Prometheus,1796987042
+2026-12-10T21:24:42+00:00,2026-12-11T11:03:47+00:00,United Kingdom,Xanax,0,1305,restock,Prometheus,1796987027
+2026-12-10T21:24:53+00:00,2026-12-11T11:04:02+00:00,UAE,Natural Pearls,4790,0,stockout,YATA,1796987042
