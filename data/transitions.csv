@@ -8180,3 +8180,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-13T23:53:02+00:00,2026-12-14T12:44:23+00:00,UAE,Tribulus Omanense,16,0,stockout,Prometheus,1797252263
 2026-12-13T23:52:54+00:00,2026-12-14T12:44:28+00:00,Hawaii,Shark Fin,1589,0,stockout,Prometheus,1797252268
 2026-12-13T23:51:17+00:00,2026-12-14T12:44:11+00:00,China,Panda Plushie,877,0,stockout,Prometheus,1797252251
+2026-12-14T12:43:51+00:00,2026-12-15T10:21:22+00:00,South Africa,African Violet,0,3073,restock,YATA,1797330082
+2026-12-14T12:44:23+00:00,2026-12-15T10:21:05+00:00,UAE,Tribulus Omanense,0,9698,restock,Prometheus,1797330065
+2026-12-14T12:44:11+00:00,2026-12-15T10:21:28+00:00,China,Panda Plushie,0,2431,restock,Prometheus,1797330088
