@@ -8183,3 +8183,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-14T12:43:51+00:00,2026-12-15T10:21:22+00:00,South Africa,African Violet,0,3073,restock,YATA,1797330082
 2026-12-14T12:44:23+00:00,2026-12-15T10:21:05+00:00,UAE,Tribulus Omanense,0,9698,restock,Prometheus,1797330065
 2026-12-14T12:44:11+00:00,2026-12-15T10:21:28+00:00,China,Panda Plushie,0,2431,restock,Prometheus,1797330088
+2026-12-15T10:21:13+00:00,2026-12-16T04:48:37+00:00,Canada,Xanax,0,1530,restock,YATA,1797396517
+2026-12-15T10:21:05+00:00,2026-12-16T04:48:25+00:00,UAE,Natural Pearls,4808,0,stockout,Prometheus,1797396505
+2026-12-15T10:21:22+00:00,2026-12-16T04:46:39+00:00,Hawaii,Shark Fin,0,757,restock,Prometheus,1797396399
