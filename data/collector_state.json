@@ -2,110 +2,110 @@
   "items": {
     "South Africa|Raw Ivory": {
       "confirmed": 0,
-      "last_update": 1797435682,
-      "confirmed_at": "2026-12-16T15:41:22+00:00"
+      "last_update": 1797461250,
+      "confirmed_at": "2026-12-16T22:47:30+00:00"
     },
     "South Africa|Xanax": {
-      "confirmed": 1091,
-      "last_update": 1797435682,
-      "confirmed_at": "2026-12-16T15:41:22+00:00"
+      "confirmed": 1175,
+      "last_update": 1797461250,
+      "confirmed_at": "2026-12-16T22:47:30+00:00"
     },
     "South Africa|Smoke Grenade": {
-      "confirmed": 0,
-      "last_update": 1797435682,
-      "confirmed_at": "2026-12-16T15:41:22+00:00"
+      "confirmed": 1233,
+      "last_update": 1797461250,
+      "confirmed_at": "2026-12-16T22:47:30+00:00"
     },
     "South Africa|Lion Plushie": {
-      "confirmed": 1125,
-      "last_update": 1797435682,
-      "confirmed_at": "2026-12-16T15:41:22+00:00"
+      "confirmed": 1504,
+      "last_update": 1797461250,
+      "confirmed_at": "2026-12-16T22:47:30+00:00"
     },
     "South Africa|African Violet": {
-      "confirmed": 1348,
-      "last_update": 1797435682,
-      "confirmed_at": "2026-12-16T15:41:22+00:00"
+      "confirmed": 0,
+      "last_update": 1797461250,
+      "confirmed_at": "2026-12-16T22:47:30+00:00"
     },
     "Japan|Xanax": {
       "confirmed": 0,
-      "last_update": 1797435684,
-      "confirmed_at": "2026-12-16T15:41:24+00:00"
+      "last_update": 1797461259,
+      "confirmed_at": "2026-12-16T22:47:39+00:00"
     },
     "Canada|Xanax": {
-      "confirmed": 489,
-      "last_update": 1797435651,
-      "confirmed_at": "2026-12-16T15:40:51+00:00"
+      "confirmed": 0,
+      "last_update": 1797461251,
+      "confirmed_at": "2026-12-16T22:47:31+00:00"
     },
     "United Kingdom|Xanax": {
-      "confirmed": 2111,
-      "last_update": 1797435683,
-      "confirmed_at": "2026-12-16T15:41:23+00:00"
+      "confirmed": 4304,
+      "last_update": 1797461253,
+      "confirmed_at": "2026-12-16T22:47:33+00:00"
     },
     "UAE|Tribulus Omanense": {
-      "confirmed": 2877,
-      "last_update": 1797435659,
-      "confirmed_at": "2026-12-16T15:40:59+00:00"
+      "confirmed": 9940,
+      "last_update": 1797461169,
+      "confirmed_at": "2026-12-16T22:46:09+00:00"
     },
     "UAE|Camel Plushie": {
-      "confirmed": 802,
-      "last_update": 1797435659,
-      "confirmed_at": "2026-12-16T15:40:59+00:00"
+      "confirmed": 1509,
+      "last_update": 1797461169,
+      "confirmed_at": "2026-12-16T22:46:09+00:00"
     },
     "Switzerland|Neumune Tablet": {
       "confirmed": 0,
-      "last_update": 1797435680,
-      "confirmed_at": "2026-12-16T15:41:20+00:00"
+      "last_update": 1797461259,
+      "confirmed_at": "2026-12-16T22:47:39+00:00"
     },
     "China|Blank Casino Chips": {
-      "confirmed": 948,
-      "last_update": 1797435675,
-      "confirmed_at": "2026-12-16T15:41:15+00:00"
+      "confirmed": 920,
+      "last_update": 1797461243,
+      "confirmed_at": "2026-12-16T22:47:23+00:00"
     },
     "China|Panda Plushie": {
-      "confirmed": 0,
-      "last_update": 1797435675,
-      "confirmed_at": "2026-12-16T15:41:15+00:00"
+      "confirmed": 1677,
+      "last_update": 1797461243,
+      "confirmed_at": "2026-12-16T22:47:23+00:00"
     },
     "China|Pangolin Scales": {
-      "confirmed": 266,
-      "last_update": 1797435675,
-      "confirmed_at": "2026-12-16T15:41:15+00:00"
+      "confirmed": 1729,
+      "last_update": 1797461243,
+      "confirmed_at": "2026-12-16T22:47:23+00:00"
     },
     "UAE|Natural Pearls": {
-      "confirmed": 92,
-      "last_update": 1797435659,
-      "confirmed_at": "2026-12-16T15:40:59+00:00"
+      "confirmed": 0,
+      "last_update": 1797461169,
+      "confirmed_at": "2026-12-16T22:46:09+00:00"
     },
     "Hawaii|Shark Fin": {
       "confirmed": 0,
-      "last_update": 1797435680,
-      "confirmed_at": "2026-12-16T15:41:20+00:00"
+      "last_update": 1797461255,
+      "confirmed_at": "2026-12-16T22:47:35+00:00"
     },
     "China|Peony": {
-      "confirmed": 3698,
-      "last_update": 1797435675,
-      "confirmed_at": "2026-12-16T15:41:15+00:00"
+      "confirmed": 0,
+      "last_update": 1797461243,
+      "confirmed_at": "2026-12-16T22:47:23+00:00"
     }
   },
   "provider_updates": {
     "YATA": {
-      "Canada": 1797435651,
-      "United Kingdom": 1797435645,
-      "Switzerland": 1797435680,
-      "Japan": 1797435626,
-      "China": 1797435638,
-      "UAE": 1797435599,
-      "South Africa": 1797435661,
-      "Hawaii": 1797435680
+      "Canada": 1797461251,
+      "United Kingdom": 1797461216,
+      "Switzerland": 1797461227,
+      "Japan": 1797461189,
+      "China": 1797461198,
+      "UAE": 1797461161,
+      "South Africa": 1797461235,
+      "Hawaii": 1797461243
     },
     "Prometheus": {
-      "United Kingdom": 1797435683,
-      "Switzerland": 1797435680,
-      "Japan": 1797435684,
-      "China": 1797435675,
-      "UAE": 1797435659,
-      "South Africa": 1797435682,
-      "Canada": 1797435651,
-      "Hawaii": 1797435680
+      "United Kingdom": 1797461253,
+      "Switzerland": 1797461259,
+      "Japan": 1797461259,
+      "China": 1797461243,
+      "UAE": 1797461169,
+      "South Africa": 1797461250,
+      "Canada": 1797461150,
+      "Hawaii": 1797461255
     }
   }
 }
