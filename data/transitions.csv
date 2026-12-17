@@ -8208,3 +8208,9 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-17T09:22:13+00:00,2026-12-17T15:56:51+00:00,South Africa,Xanax,676,0,stockout,YATA,1797523011
 2026-12-17T09:21:53+00:00,2026-12-17T15:56:42+00:00,China,Panda Plushie,1879,0,stockout,Prometheus,1797523002
 2026-12-17T09:21:53+00:00,2026-12-17T15:56:42+00:00,China,Pangolin Scales,3090,0,stockout,Prometheus,1797523002
+2026-12-17T15:56:51+00:00,2026-12-17T20:27:44+00:00,South Africa,Raw Ivory,0,1745,restock,Prometheus,1797539264
+2026-12-17T15:56:51+00:00,2026-12-17T20:27:44+00:00,South Africa,Xanax,0,1141,restock,Prometheus,1797539264
+2026-12-17T15:56:51+00:00,2026-12-17T20:27:44+00:00,South Africa,Smoke Grenade,2035,0,stockout,Prometheus,1797539264
+2026-12-17T15:56:28+00:00,2026-12-17T20:26:58+00:00,UAE,Camel Plushie,500,0,stockout,YATA,1797539218
+2026-12-17T15:57:04+00:00,2026-12-17T20:27:35+00:00,Hawaii,Shark Fin,0,1196,restock,Prometheus,1797539255
+2026-12-17T15:56:42+00:00,2026-12-17T20:27:32+00:00,China,Pangolin Scales,0,2993,restock,Prometheus,1797539252
