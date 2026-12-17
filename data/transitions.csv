@@ -8202,3 +8202,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-16T22:47:31+00:00,2026-12-17T02:54:03+00:00,Canada,Xanax,0,2331,restock,Prometheus,1797476043
 2026-12-16T22:46:09+00:00,2026-12-17T02:53:55+00:00,UAE,Camel Plushie,1509,0,stockout,Prometheus,1797476035
 2026-12-16T22:47:23+00:00,2026-12-17T02:54:01+00:00,China,Peony,0,5526,restock,YATA,1797476041
+2026-12-17T02:54:03+00:00,2026-12-17T09:22:08+00:00,Canada,Xanax,2331,0,stockout,Prometheus,1797499328
+2026-12-17T02:53:55+00:00,2026-12-17T09:22:03+00:00,UAE,Camel Plushie,0,1567,restock,Prometheus,1797499323
+2026-12-17T02:53:55+00:00,2026-12-17T09:22:03+00:00,UAE,Natural Pearls,0,3538,restock,Prometheus,1797499323
