@@ -8214,3 +8214,9 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-17T15:56:28+00:00,2026-12-17T20:26:58+00:00,UAE,Camel Plushie,500,0,stockout,YATA,1797539218
 2026-12-17T15:57:04+00:00,2026-12-17T20:27:35+00:00,Hawaii,Shark Fin,0,1196,restock,Prometheus,1797539255
 2026-12-17T15:56:42+00:00,2026-12-17T20:27:32+00:00,China,Pangolin Scales,0,2993,restock,Prometheus,1797539252
+2026-12-17T20:27:44+00:00,2026-12-17T23:48:29+00:00,South Africa,Raw Ivory,1745,0,stockout,Prometheus,1797551309
+2026-12-17T20:27:44+00:00,2026-12-17T23:48:29+00:00,South Africa,Smoke Grenade,0,1698,restock,Prometheus,1797551309
+2026-12-17T20:27:44+00:00,2026-12-17T23:48:29+00:00,South Africa,Lion Plushie,533,0,stockout,Prometheus,1797551309
+2026-12-17T20:26:58+00:00,2026-12-17T23:47:40+00:00,UAE,Camel Plushie,0,692,restock,Prometheus,1797551260
+2026-12-17T20:27:35+00:00,2026-12-17T23:48:18+00:00,Hawaii,Shark Fin,1196,0,stockout,Prometheus,1797551298
+2026-12-17T20:27:32+00:00,2026-12-17T23:48:32+00:00,China,Panda Plushie,0,22,restock,Prometheus,1797551312
