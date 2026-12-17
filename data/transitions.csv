@@ -8205,3 +8205,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-17T02:54:03+00:00,2026-12-17T09:22:08+00:00,Canada,Xanax,2331,0,stockout,Prometheus,1797499328
 2026-12-17T02:53:55+00:00,2026-12-17T09:22:03+00:00,UAE,Camel Plushie,0,1567,restock,Prometheus,1797499323
 2026-12-17T02:53:55+00:00,2026-12-17T09:22:03+00:00,UAE,Natural Pearls,0,3538,restock,Prometheus,1797499323
+2026-12-17T09:22:13+00:00,2026-12-17T15:56:51+00:00,South Africa,Xanax,676,0,stockout,YATA,1797523011
+2026-12-17T09:21:53+00:00,2026-12-17T15:56:42+00:00,China,Panda Plushie,1879,0,stockout,Prometheus,1797523002
+2026-12-17T09:21:53+00:00,2026-12-17T15:56:42+00:00,China,Pangolin Scales,3090,0,stockout,Prometheus,1797523002
