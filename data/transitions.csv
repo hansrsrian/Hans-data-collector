@@ -8227,3 +8227,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-17T23:47:40+00:00,2026-12-18T02:54:55+00:00,UAE,Camel Plushie,692,0,stockout,Prometheus,1797562495
 2026-12-17T23:47:40+00:00,2026-12-18T02:54:55+00:00,UAE,Natural Pearls,3024,0,stockout,Prometheus,1797562495
 2026-12-17T23:48:32+00:00,2026-12-18T02:54:57+00:00,China,Panda Plushie,22,0,stockout,YATA,1797562497
+2026-12-18T02:55:03+00:00,2026-12-18T09:18:19+00:00,South Africa,Xanax,0,2250,restock,YATA,1797585499
+2026-12-18T02:55:02+00:00,2026-12-18T09:18:00+00:00,Canada,Xanax,553,0,stockout,YATA,1797585480
+2026-12-18T02:54:55+00:00,2026-12-18T09:19:00+00:00,UAE,Natural Pearls,0,2376,restock,Prometheus,1797585540
+2026-12-18T02:54:44+00:00,2026-12-18T09:18:57+00:00,Switzerland,Neumune Tablet,0,2,restock,YATA,1797585537
