@@ -8241,3 +8241,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-18T15:52:22+00:00,2026-12-18T20:17:21+00:00,South Africa,Lion Plushie,2235,0,stockout,Prometheus,1797625041
 2026-12-18T15:51:44+00:00,2026-12-18T20:18:17+00:00,UAE,Natural Pearls,1962,0,stockout,YATA,1797625097
 2026-12-18T15:52:05+00:00,2026-12-18T20:18:35+00:00,Hawaii,Shark Fin,491,0,stockout,Prometheus,1797625115
+2026-12-18T20:17:21+00:00,2026-12-18T23:45:15+00:00,South Africa,Raw Ivory,808,0,stockout,YATA,1797637515
+2026-12-18T20:17:21+00:00,2026-12-18T23:45:15+00:00,South Africa,African Violet,5691,0,stockout,YATA,1797637515
+2026-12-18T20:18:17+00:00,2026-12-18T23:45:40+00:00,UAE,Natural Pearls,0,1197,restock,Prometheus,1797637540
+2026-12-18T20:18:22+00:00,2026-12-18T23:45:43+00:00,China,Panda Plushie,0,2005,restock,Prometheus,1797637543
