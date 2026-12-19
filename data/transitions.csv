@@ -8255,3 +8255,9 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-19T02:44:27+00:00,2026-12-19T08:41:35+00:00,South Africa,Smoke Grenade,2190,0,stockout,Prometheus,1797669695
 2026-12-19T02:44:04+00:00,2026-12-19T08:41:21+00:00,UAE,Tribulus Omanense,0,2577,restock,Prometheus,1797669681
 2026-12-19T02:43:41+00:00,2026-12-19T08:41:31+00:00,China,Panda Plushie,2096,0,stockout,Prometheus,1797669691
+2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,Raw Ivory,632,0,stockout,YATA,1797691406
+2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,Xanax,0,806,restock,YATA,1797691406
+2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,Smoke Grenade,0,948,restock,YATA,1797691406
+2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,Lion Plushie,2030,0,stockout,YATA,1797691406
+2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,African Violet,9837,0,stockout,YATA,1797691406
+2026-12-19T08:41:22+00:00,2026-12-19T14:43:19+00:00,Canada,Xanax,0,2163,restock,Prometheus,1797691399
