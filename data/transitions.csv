@@ -8261,3 +8261,8 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,Lion Plushie,2030,0,stockout,YATA,1797691406
 2026-12-19T08:41:35+00:00,2026-12-19T14:43:26+00:00,South Africa,African Violet,9837,0,stockout,YATA,1797691406
 2026-12-19T08:41:22+00:00,2026-12-19T14:43:19+00:00,Canada,Xanax,0,2163,restock,Prometheus,1797691399
+2026-12-19T14:43:26+00:00,2026-12-19T18:53:53+00:00,South Africa,Lion Plushie,0,1664,restock,Prometheus,1797706433
+2026-12-19T14:43:26+00:00,2026-12-19T18:53:53+00:00,South Africa,African Violet,0,4374,restock,Prometheus,1797706433
+2026-12-19T14:43:27+00:00,2026-12-19T18:53:23+00:00,UAE,Camel Plushie,361,0,stockout,YATA,1797706403
+2026-12-19T14:43:27+00:00,2026-12-19T18:53:23+00:00,UAE,Natural Pearls,4514,0,stockout,YATA,1797706403
+2026-12-19T14:43:21+00:00,2026-12-19T18:54:13+00:00,China,Panda Plushie,0,1055,restock,Prometheus,1797706453
