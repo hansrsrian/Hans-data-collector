@@ -8288,3 +8288,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-20T16:13:27+00:00,2026-12-20T20:09:22+00:00,South Africa,Smoke Grenade,0,1627,restock,Prometheus,1797797362
 2026-12-20T16:12:38+00:00,2026-12-20T20:09:40+00:00,Canada,Xanax,0,568,restock,Prometheus,1797797380
 2026-12-20T16:13:20+00:00,2026-12-20T20:09:36+00:00,Hawaii,Shark Fin,0,4199,restock,YATA,1797797376
+2026-12-20T20:09:22+00:00,2026-12-20T23:36:17+00:00,South Africa,Xanax,1302,0,stockout,Prometheus,1797809777
