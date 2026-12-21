@@ -8294,3 +8294,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-20T23:36:08+00:00,2026-12-21T02:39:26+00:00,China,Panda Plushie,0,813,restock,Prometheus,1797820766
 2026-12-21T02:39:11+00:00,2026-12-21T09:42:43+00:00,South Africa,Raw Ivory,2320,0,stockout,Prometheus,1797846163
 2026-12-21T02:39:26+00:00,2026-12-21T09:43:02+00:00,China,Peony,7296,0,stockout,Prometheus,1797846182
+2026-12-21T09:42:43+00:00,2026-12-21T19:31:11+00:00,South Africa,Xanax,0,222,restock,Prometheus,1797881471
+2026-12-21T09:43:48+00:00,2026-12-21T19:31:03+00:00,UAE,Tribulus Omanense,5158,0,stockout,YATA,1797881463
+2026-12-21T09:43:02+00:00,2026-12-21T19:30:26+00:00,China,Panda Plushie,666,0,stockout,YATA,1797881426
+2026-12-21T09:43:02+00:00,2026-12-21T19:30:26+00:00,China,Peony,0,6330,restock,YATA,1797881426
