@@ -8304,3 +8304,5 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-22T01:50:08+00:00,2026-12-22T08:14:58+00:00,South Africa,Smoke Grenade,1479,0,stockout,YATA,1797927298
 2026-12-22T01:50:08+00:00,2026-12-22T08:14:58+00:00,South Africa,Lion Plushie,0,96,restock,YATA,1797927298
 2026-12-22T01:50:23+00:00,2026-12-22T08:15:31+00:00,Hawaii,Shark Fin,0,480,restock,YATA,1797927331
+2026-12-22T08:15:37+00:00,2026-12-22T15:57:43+00:00,UAE,Camel Plushie,1857,0,stockout,Prometheus,1797955063
+2026-12-22T08:15:31+00:00,2026-12-22T15:57:54+00:00,Hawaii,Shark Fin,480,0,stockout,Prometheus,1797955074
