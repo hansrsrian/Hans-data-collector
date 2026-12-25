@@ -4391,3 +4391,5 @@ collection_timestamp,source,success,parsed_items,fresh_countries,error
 2026-12-25T00:43:00.465221+00:00,Prometheus,False,0,0,HTTPError: HTTP Error 503: Service Unavailable
 2026-12-25T07:04:47.281052+00:00,YATA,True,16,8,
 2026-12-25T07:04:47.281052+00:00,Prometheus,True,17,8,
+2026-12-25T14:43:28.727654+00:00,YATA,True,16,8,
+2026-12-25T14:43:28.727654+00:00,Prometheus,True,17,8,

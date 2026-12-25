@@ -8322,3 +8322,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-25T00:42:28+00:00,2026-12-25T07:04:35+00:00,Canada,Xanax,0,419,restock,Prometheus,1798182275
 2026-12-24T20:32:08+00:00,2026-12-25T00:42:33+00:00,Hawaii,Shark Fin,0,3614,restock,YATA,1798159353
 2026-12-25T00:42:04+00:00,2026-12-25T07:04:39+00:00,China,Panda Plushie,0,980,restock,Prometheus,1798182279
+2026-12-25T07:03:49+00:00,2026-12-25T14:41:48+00:00,South Africa,Xanax,1444,0,stockout,YATA,1798209708
+2026-12-25T07:03:49+00:00,2026-12-25T14:41:48+00:00,South Africa,Lion Plushie,0,106,restock,YATA,1798209708
+2026-12-25T07:04:35+00:00,2026-12-25T14:41:38+00:00,Canada,Xanax,419,0,stockout,Prometheus,1798209698
+2026-12-25T07:04:40+00:00,2026-12-25T14:43:20+00:00,Hawaii,Shark Fin,3215,0,stockout,Prometheus,1798209800
