@@ -8317,3 +8317,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-23T07:49:01+00:00,2026-12-23T15:20:18+00:00,China,Panda Plushie,0,2144,restock,YATA,1798039218
 2026-12-23T15:20:06+00:00,2026-12-23T20:48:22+00:00,South Africa,Xanax,0,1951,restock,YATA,1798058902
 2026-12-23T20:47:55+00:00,2026-12-24T00:57:22+00:00,Canada,Xanax,1601,0,stockout,YATA,1798073842
+2026-12-24T14:56:50+00:00,2026-12-24T20:32:57+00:00,China,Panda Plushie,667,0,stockout,YATA,1798144377
