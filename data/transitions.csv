@@ -8337,3 +8337,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-26T00:16:05+00:00,2026-12-26T06:16:21+00:00,South Africa,Lion Plushie,0,1895,restock,Prometheus,1798265781
 2026-12-26T00:15:49+00:00,2026-12-26T06:16:00+00:00,UAE,Camel Plushie,0,953,restock,YATA,1798265760
 2026-12-25T07:04:39+00:00,2026-12-25T20:15:10+00:00,China,Blank Casino Chips,7,0,stockout,Prometheus,1798229710
+2026-12-26T06:16:21+00:00,2026-12-26T13:28:48+00:00,South Africa,Xanax,1687,0,stockout,Prometheus,1798291728
+2026-12-26T06:16:21+00:00,2026-12-26T13:28:48+00:00,South Africa,Smoke Grenade,0,656,restock,Prometheus,1798291728
+2026-12-26T06:16:34+00:00,2026-12-26T13:28:42+00:00,Hawaii,Shark Fin,1103,0,stockout,Prometheus,1798291722
+2026-12-26T06:16:00+00:00,2026-12-26T13:28:32+00:00,China,Panda Plushie,1701,0,stockout,YATA,1798291712
