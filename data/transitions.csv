@@ -8341,3 +8341,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-26T06:16:21+00:00,2026-12-26T13:28:48+00:00,South Africa,Smoke Grenade,0,656,restock,Prometheus,1798291728
 2026-12-26T06:16:34+00:00,2026-12-26T13:28:42+00:00,Hawaii,Shark Fin,1103,0,stockout,Prometheus,1798291722
 2026-12-26T06:16:00+00:00,2026-12-26T13:28:32+00:00,China,Panda Plushie,1701,0,stockout,YATA,1798291712
+2026-12-26T13:28:32+00:00,2026-12-26T18:17:16+00:00,China,Panda Plushie,0,2118,restock,Prometheus,1798309036
