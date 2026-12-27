@@ -8353,3 +8353,5 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-27T07:43:36+00:00,2026-12-27T14:51:22+00:00,China,Peony,0,1536,restock,Prometheus,1798383082
 2026-12-27T14:51:23+00:00,2026-12-27T19:22:22+00:00,South Africa,Lion Plushie,1248,0,stockout,Prometheus,1798399342
 2026-12-27T14:51:16+00:00,2026-12-27T19:22:11+00:00,Hawaii,Shark Fin,0,2728,restock,YATA,1798399331
+2026-12-27T19:22:22+00:00,2026-12-27T23:05:58+00:00,South Africa,Lion Plushie,0,1043,restock,Prometheus,1798412758
+2026-12-27T19:22:11+00:00,2026-12-27T23:06:49+00:00,Hawaii,Shark Fin,2728,0,stockout,YATA,1798412809
