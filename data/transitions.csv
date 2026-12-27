@@ -8345,3 +8345,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-26T18:18:17+00:00,2026-12-26T22:09:23+00:00,South Africa,Xanax,0,2345,restock,Prometheus,1798322963
 2026-12-26T18:18:17+00:00,2026-12-26T22:09:27+00:00,Hawaii,Shark Fin,0,721,restock,Prometheus,1798322967
 2026-12-26T06:16:00+00:00,2026-12-26T18:17:16+00:00,China,Blank Casino Chips,0,976,restock,Prometheus,1798309036
+2026-12-26T22:09:23+00:00,2026-12-27T01:30:47+00:00,South Africa,Xanax,2345,0,stockout,YATA,1798335047
