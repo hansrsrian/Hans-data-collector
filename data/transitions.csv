@@ -8357,3 +8357,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-27T19:22:11+00:00,2026-12-27T23:06:49+00:00,Hawaii,Shark Fin,2728,0,stockout,YATA,1798412809
 2026-12-27T23:05:58+00:00,2026-12-28T02:50:38+00:00,South Africa,Raw Ivory,0,474,restock,Prometheus,1798426238
 2026-12-28T02:50:40+00:00,2026-12-28T10:43:34+00:00,Hawaii,Shark Fin,0,1229,restock,Prometheus,1798454614
+2026-12-28T10:43:51+00:00,2026-12-28T21:11:31+00:00,South Africa,Raw Ivory,1650,0,stockout,Prometheus,1798492291
+2026-12-28T10:42:58+00:00,2026-12-28T21:11:36+00:00,Canada,Xanax,2305,0,stockout,Prometheus,1798492296
+2026-12-28T10:43:34+00:00,2026-12-28T21:11:29+00:00,Hawaii,Shark Fin,1229,0,stockout,Prometheus,1798492289
