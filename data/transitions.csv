@@ -8363,3 +8363,7 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-28T21:11:31+00:00,2026-12-29T03:44:18+00:00,South Africa,Raw Ivory,0,682,restock,Prometheus,1798515858
 2026-12-28T21:11:31+00:00,2026-12-29T03:44:18+00:00,South Africa,Xanax,0,1280,restock,Prometheus,1798515858
 2026-12-28T21:11:36+00:00,2026-12-29T03:44:00+00:00,Canada,Xanax,0,571,restock,Prometheus,1798515840
+2026-12-29T03:44:18+00:00,2026-12-29T11:44:50+00:00,South Africa,Lion Plushie,1985,0,stockout,Prometheus,1798544690
+2026-12-29T03:44:18+00:00,2026-12-29T11:44:50+00:00,South Africa,African Violet,9644,0,stockout,Prometheus,1798544690
+2026-12-29T03:44:04+00:00,2026-12-29T11:44:04+00:00,China,Panda Plushie,1627,0,stockout,Prometheus,1798544644
+2026-12-29T03:44:04+00:00,2026-12-29T11:44:04+00:00,China,Pangolin Scales,2363,0,stockout,Prometheus,1798544644
