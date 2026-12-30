@@ -8389,3 +8389,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-30T00:49:50+00:00,2026-12-30T07:30:16+00:00,South Africa,Lion Plushie,0,277,restock,Prometheus,1798615816
 2026-12-30T00:49:43+00:00,2026-12-30T07:29:40+00:00,UAE,Tribulus Omanense,0,3643,restock,Prometheus,1798615780
 2026-12-30T00:49:11+00:00,2026-12-30T07:30:22+00:00,China,Pangolin Scales,0,3119,restock,Prometheus,1798615822
+2026-12-30T07:29:56+00:00,2026-12-30T15:30:39+00:00,Canada,Xanax,1535,0,stockout,Prometheus,1798644639
