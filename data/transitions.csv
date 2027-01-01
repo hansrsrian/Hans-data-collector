@@ -8404,3 +8404,4 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-31T09:15:12+00:00,2026-12-31T17:19:14+00:00,China,Panda Plushie,0,1763,restock,YATA,1798737554
 2026-12-31T17:21:53+00:00,2026-12-31T22:45:09+00:00,South Africa,Raw Ivory,0,771,restock,Prometheus,1798757109
 2026-12-31T17:21:18+00:00,2026-12-31T22:45:29+00:00,Canada,Xanax,0,543,restock,Prometheus,1798757129
+2026-12-31T22:45:09+00:00,2027-01-01T03:20:14+00:00,South Africa,Raw Ivory,771,0,stockout,YATA,1798773614
