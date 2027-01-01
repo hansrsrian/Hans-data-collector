@@ -8406,3 +8406,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2026-12-31T17:21:18+00:00,2026-12-31T22:45:29+00:00,Canada,Xanax,0,543,restock,Prometheus,1798757129
 2026-12-31T22:45:09+00:00,2027-01-01T03:20:14+00:00,South Africa,Raw Ivory,771,0,stockout,YATA,1798773614
 2027-01-01T03:20:14+00:00,2027-01-01T11:34:58+00:00,South Africa,Lion Plushie,1781,0,stockout,Prometheus,1798803298
+2027-01-01T11:34:58+00:00,2027-01-01T19:00:49+00:00,South Africa,Xanax,0,1320,restock,YATA,1798830049
+2027-01-01T11:34:58+00:00,2027-01-01T19:00:49+00:00,South Africa,Lion Plushie,0,1625,restock,YATA,1798830049
+2027-01-01T11:35:23+00:00,2027-01-01T19:00:33+00:00,Canada,Xanax,1467,0,stockout,Prometheus,1798830033
