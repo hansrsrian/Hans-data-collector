@@ -8409,3 +8409,6 @@ lower_bound,upper_bound,country,item,from_stock,to_stock,type,source,source_upda
 2027-01-01T11:34:58+00:00,2027-01-01T19:00:49+00:00,South Africa,Xanax,0,1320,restock,YATA,1798830049
 2027-01-01T11:34:58+00:00,2027-01-01T19:00:49+00:00,South Africa,Lion Plushie,0,1625,restock,YATA,1798830049
 2027-01-01T11:35:23+00:00,2027-01-01T19:00:33+00:00,Canada,Xanax,1467,0,stockout,Prometheus,1798830033
+2027-01-01T19:00:49+00:00,2027-01-02T00:37:05+00:00,South Africa,Xanax,1320,0,stockout,YATA,1798850225
+2027-01-01T19:00:33+00:00,2027-01-02T00:37:05+00:00,Canada,Xanax,0,843,restock,Prometheus,1798850225
+2027-01-01T19:00:44+00:00,2027-01-02T00:36:59+00:00,China,Panda Plushie,1218,0,stockout,YATA,1798850219
